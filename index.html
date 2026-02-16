@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Disaster Preparedness Guide</title>
+
+<style>
+
+/* ===========================
+   GLOBAL STYLES
+=========================== */
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+color:white;
+overflow-x:hidden;
+}
+
+/* ===========================
+   HEADER
+=========================== */
+
+header{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+background:linear-gradient(to right,#141e30,#243b55);
+}
+
+header h1{
+font-size:50px;
+letter-spacing:2px;
+text-shadow:0 0 15px cyan;
+animation:glow 2s infinite alternate;
+}
+
+header p{
+margin-top:20px;
+font-size:20px;
+width:70%;
+opacity:0.8;
+}
+
+@keyframes glow{
+from{text-shadow:0 0 10px cyan;}
+to{text-shadow:0 0 25px #00ffff;}
+}
+
+nav{
+position:fixed;
+top:0;
+width:100%;
+background:rgba(0,0,0,0.8);
+display:flex;
+justify-content:center;
+gap:30px;
+padding:15px;
+z-index:1000;
+backdrop-filter:blur(10px);
+}
+
+nav a{
+color:white;
+text-decoration:none;
+font-weight:bold;
+transition:0.3s;
+}
+
+nav a:hover{
+color:#00ffff;
+text-shadow:0 0 10px cyan;
+}
+
+/* ===========================
+   SECTION STYLE
+=========================== */
+
+.section{
+padding:80px 20px;
+min-height:100vh;
+display:flex;
+flex-direction:column;
+align-items:center;
+text-align:center;
+}
+
+.section h2{
+font-size:40px;
+margin-bottom:20px;
+text-shadow:0 0 10px #00ffff;
+}
+
+.card{
+background:rgba(255,255,255,0.1);
+border-radius:15px;
+padding:30px;
+width:80%;
+margin:20px 0;
+box-shadow:0 0 20px rgba(0,255,255,0.2);
+transition:0.4s;
+}
+
+.card:hover{
+transform:scale(1.03);
+box-shadow:0 0 30px rgba(0,255,255,0.6);
+}
+
+ul{
+text-align:left;
+margin-top:15px;
+line-height:1.8;
+}
+
+/* ===========================
+   FOOTER
+=========================== */
+
+footer{
+padding:30px;
+text-align:center;
+background:black;
+}
+
+/* ===========================
+   BUTTON
+=========================== */
+
+button{
+padding:10px 20px;
+border:none;
+border-radius:30px;
+background:#00ffff;
+color:black;
+font-weight:bold;
+cursor:pointer;
+margin-top:15px;
+transition:0.3s;
+}
+
+button:hover{
+background:white;
+transform:scale(1.1);
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media(max-width:768px){
+header h1{
+font-size:32px;
+}
+.card{
+width:95%;
+}
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+<a href="#earthquake">Earthquake</a>
+<a href="#flood">Flood</a>
+<a href="#fire">Fire</a>
+<a href="#cyclone">Cyclone</a>
+</nav>
+
+<header>
+<h1>Disaster Preparedness Guide</h1>
+<p>Learn how to stay safe during natural disasters. Preparedness saves lives.</p>
+</header>
+
+<!-- ================= EARTHQUAKE ================= -->
+
+<section class="section" id="earthquake">
+<h2>🌍 Earthquake Safety</h2>
+
+<div class="card">
+<h3>What To Do During Earthquake</h3>
+<ul>
+<li>Drop to the ground immediately.</li>
+<li>Take cover under strong furniture.</li>
+<li>Hold on until shaking stops.</li>
+<li>Stay away from windows.</li>
+<li>Do not use elevators.</li>
+<li>If outside, move to open area.</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>Earthquake Survival Checklist</h3>
+<ul>
+<li>Emergency water supply</li>
+<li>First aid kit</li>
+<li>Flashlight & batteries</li>
+<li>Whistle</li>
+<li>Important documents</li>
+<li>Battery radio</li>
+</ul>
+</div>
+
+</section>
+
+<!-- ================= FLOOD ================= -->
+
+<section class="section" id="flood">
+<h2>🌊 Flood Safety</h2>
+
+<div class="card">
+<h3>What To Do During Flood</h3>
+<ul>
+<li>Move to higher ground immediately.</li>
+<li>Avoid walking in flood water.</li>
+<li>Turn off electricity if safe.</li>
+<li>Do not drive through water.</li>
+<li>Listen to emergency alerts.</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>Flood Survival Checklist</h3>
+<ul>
+<li>Drinking water</li>
+<li>Dry clothes</li>
+<li>Waterproof bag</li>
+<li>Portable charger</li>
+<li>Emergency food</li>
+</ul>
+</div>
+
+</section>
+
+<!-- ================= FIRE ================= -->
+
+<section class="section" id="fire">
+<h2>🔥 Fire Safety</h2>
+
+<div class="card">
+<h3>What To Do During Fire</h3>
+<ul>
+<li>Raise alarm immediately.</li>
+<li>Use stairs, not elevators.</li>
+<li>Crawl under smoke.</li>
+<li>Cover nose with cloth.</li>
+<li>Stop, Drop and Roll if clothes catch fire.</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>Fire Survival Checklist</h3>
+<ul>
+<li>Fire extinguisher</li>
+<li>Smoke alarm</li>
+<li>Emergency exits plan</li>
+<li>Emergency contact numbers</li>
+</ul>
+</div>
+
+</section>
+
+<!-- ================= CYCLONE ================= -->
+
+<section class="section" id="cyclone">
+<h2>🌪 Cyclone Safety</h2>
+
+<div class="card">
+<h3>What To Do During Cyclone</h3>
+<ul>
+<li>Stay indoors.</li>
+<li>Close doors and windows.</li>
+<li>Avoid coastal areas.</li>
+<li>Keep emergency kit ready.</li>
+<li>Follow government instructions.</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>Cyclone Survival Checklist</h3>
+<ul>
+<li>Emergency food & water</li>
+<li>Flashlight</li>
+<li>Portable radio</li>
+<li>Medicines</li>
+<li>Power bank</li>
+</ul>
+</div>
+
+</section>
+
+<footer>
+<p>© 2026 Disaster Preparedness Awareness Project</p>
+</footer>
+
+</body>
+</html>
